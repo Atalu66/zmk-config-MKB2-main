@@ -67,7 +67,7 @@ manifest:
       remote: cormoran
       revision: main # or latest commit hash
     # Required: Use ZMK with custom studio protocol support
-    - name: zmk
+    - name: zmk-v0.3+custom-studio-protocol
       remote: cormoran
       revision: v0.3+custom-studio-protocol
       import:
