@@ -63,6 +63,16 @@ manifest:
       remote: te9no
       revision: 3570fa76ed9356afb48cceecd14c05d980a7c788
 
+    - name: zmk-behavior-runtime-sensor-rotate
+      remote: cormoran
+      revision: main # or latest commit hash
+    # Required: Use ZMK with custom studio protocol support
+    - name: zmk
+      remote: cormoran
+      revision: v0.3+custom-studio-protocol
+      import:
+        file: app/west.yml
+
   self:
     path: config
 
